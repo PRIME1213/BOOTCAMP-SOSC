@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Developer Profile Card</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* 1. Centers everything directly in the middle of the screen */
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f1f5f9;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 1rem;
+    }
+
+    /* 2. Box-like card structure */
+    .profile-card {
+      background-color: #ffffff;
+      width: 100%;
+      max-width: 360px;
+      padding: 2rem;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      border: 1px solid #e2e8f0;
+    }
+
+    /* Avatar & Online status indicator */
+    .avatar-container {
+      position: relative;
+      width: 100px;
+      height: 100px;
+      margin-bottom: 1.25rem;
+    }
+
+    .avatar {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .status-dot {
+      position: absolute;
+      bottom: 4px;
+      right: 4px;
+      width: 14px;
+      height: 14px;
+      background-color: #22c55e;
+      border-radius: 50%;
+      border: 2px solid #ffffff;
+    }
+
+    /* Typography */
+    .name {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .title {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: #2563eb;
+      margin-top: 0.25rem;
+    }
+
+    .bio {
+      font-size: 0.875rem;
+      color: #64748b;
+      line-height: 1.5;
+      margin: 1rem 0 1.25rem;
+    }
+
+    /* Skills Badges */
+    .skills-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .skill-badge {
+      background-color: #eff6ff;
+      color: #2563eb;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    /* Action Buttons */
+    .button-group {
+      display: flex;
+      gap: 0.75rem;
+      width: 100%;
+    }
+
+    .btn {
+      flex: 1;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.65rem 0;
+      border-radius: 8px;
+      text-align: center;
+      cursor: pointer;
+      /* Smooth transition for hover animations */
+      transition: background-color 0.25s ease, transform 0.15s ease;
+    }
+
+    /* Primary Follow Button: Darkens on hover */
+    .btn-follow {
+      background-color: #2563eb; /* default blue */
+      color: #ffffff;
+      border: 1px solid #2563eb;
+    }
+
+    .btn-follow:hover {
+      background-color: #1d4ed8; /* darker blue */
+      border-color: #1d4ed8;
+      transform: translateY(-2px);
+    }
+
+    .btn-follow:active {
+      transform: translateY(0);
+    }
+
+    /* Secondary Message Button */
+    .btn-message {
+      background-color: #ffffff;
+      color: #334155;
+      border: 1px solid #cbd5e1;
+    }
+
+    .btn-message:hover {
+      background-color: #f8fafc;
+      border-color: #94a3b8;
+      transform: translateY(-2px);
+    }
+
+    .btn-message:active {
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Box Structure Card -->
+  <div class="profile-card">
+    
+    <!-- Avatar Section -->
+    <div class="avatar-container">
+      <img 
+        src="image22.jpeg" 
+        alt="Bipul Kumar Gupta" 
+        class="avatar"
+      />
+      <span class="status-dot" title="Available for work"></span>
+    </div>
+
+    <!-- Text Information -->
+    <h2 class="name">Bipul Kumar Gupta</h2>
+    <p class="title">Frontend Developer &amp; Designer</p>
+    
+    <p class="bio">
+      Passionate about building accessible, fast, and responsive web applications using modern CSS.
+    </p>
+
+    <!-- Skills as Badges -->
+    <div class="skills-wrapper">
+      <span class="skill-badge">HTML5</span>
+      <span class="skill-badge">CSS3</span>
+      <span class="skill-badge">JavaScript</span>
+      <span class="skill-badge">Python</span>
+    </div>
+
+    <!-- Proper Clickable Buttons -->
+    <div class="button-group">
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-follow">Follow</a>
+      <a href="mailto:alex@example.com" class="btn btn-message">Message</a>
+    </div>
+
+  </div>
+
+</body>
+</html>

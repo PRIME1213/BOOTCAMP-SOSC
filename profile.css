@@ -1,0 +1,321 @@
+/* =========================
+   1. GLOBAL RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* =========================
+   2. PAGE
+========================= */
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Custom gradient background */
+  background: linear-gradient(
+    135deg,
+    #dbeafe,
+    #ede9fe,
+    #fce7f3
+  );
+
+  color: #1e293b;
+}
+
+
+/* =========================
+   3. PROFILE CARD
+========================= */
+
+.profile-card {
+  width: 350px;
+
+  padding: 35px 30px;
+
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.9);
+
+  border: 1px solid rgba(255, 255, 255, 0.8);
+
+  border-radius: 24px;
+
+  box-shadow:
+    0 15px 35px rgba(79, 70, 229, 0.15);
+
+  transition: all 0.3s ease;
+}
+
+
+/* Bonus: Card hover animation */
+
+.profile-card:hover {
+  transform: translateY(-6px);
+
+  box-shadow:
+    0 20px 45px rgba(79, 70, 229, 0.22);
+}
+
+
+/* =========================
+   4. AVATAR
+========================= */
+
+.avatar-container {
+  position: relative;
+
+  width: 110px;
+  height: 110px;
+
+  margin: 0 auto 18px;
+}
+
+
+.avatar {
+  width: 110px;
+  height: 110px;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  border: 4px solid #ffffff;
+
+  box-shadow:
+    0 6px 18px rgba(79, 70, 229, 0.2);
+}
+
+
+/* =========================
+   5. STATUS INDICATOR
+========================= */
+
+/* Bonus Challenge */
+
+.status-dot {
+  position: absolute;
+
+  right: 4px;
+  bottom: 5px;
+
+  width: 20px;
+  height: 20px;
+
+  background-color: #22c55e;
+
+  border: 3px solid white;
+
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 0 3px rgba(34, 197, 94, 0.15);
+}
+
+
+/* =========================
+   6. NAME
+========================= */
+
+.name {
+  font-size: 26px;
+
+  font-weight: 700;
+
+  letter-spacing: -0.5px;
+
+  color: #172033;
+
+  margin-bottom: 6px;
+}
+
+
+/* =========================
+   7. TITLE
+========================= */
+
+.title {
+  font-size: 15px;
+
+  font-weight: 600;
+
+  color: #6366f1;
+
+  letter-spacing: 0.2px;
+
+  margin-bottom: 15px;
+}
+
+
+/* =========================
+   8. BIO
+========================= */
+
+.bio {
+  font-size: 14px;
+
+  line-height: 1.6;
+
+  color: #64748b;
+
+  margin-bottom: 22px;
+}
+
+
+/* =========================
+   9. SKILLS
+========================= */
+
+.skills {
+  display: flex;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  margin-bottom: 25px;
+}
+
+
+/* Pill badges */
+
+.badge {
+  display: inline-block;
+
+  padding: 7px 13px;
+
+  background-color: #eef2ff;
+
+  color: #4f46e5;
+
+  border: 1px solid #e0e7ff;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  transition: all 0.25s ease;
+}
+
+
+/* Badge hover */
+
+.badge:hover {
+  background-color: #6366f1;
+
+  color: white;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 5px 12px rgba(99, 102, 241, 0.25);
+}
+
+
+/* =========================
+   10. BUTTONS
+========================= */
+
+.actions {
+  display: flex;
+
+  gap: 12px;
+}
+
+
+/* Common button styling */
+
+.btn {
+  flex: 1;
+
+  padding: 11px 16px;
+
+  border-radius: 10px;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  transition: all 0.25s ease;
+}
+
+
+/* Primary button */
+
+.btn-primary {
+  background-color: #6366f1;
+
+  color: white;
+
+  border: 1px solid #6366f1;
+}
+
+
+/* Primary hover */
+
+.btn-primary:hover {
+  background-color: #4f46e5;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 8px 18px rgba(79, 70, 229, 0.3);
+}
+
+
+/* Secondary button */
+
+.btn-secondary {
+  background-color: white;
+
+  color: #475569;
+
+  border: 1px solid #cbd5e1;
+}
+
+
+/* Secondary hover */
+
+.btn-secondary:hover {
+  background-color: #f8fafc;
+
+  color: #4f46e5;
+
+  border-color: #6366f1;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   11. MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 450px) {
+
+  .profile-card {
+    width: 90%;
+
+    padding: 30px 22px;
+  }
+
+}
